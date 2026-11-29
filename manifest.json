@@ -1,0 +1,16 @@
+{
+  "name": "UTN - Sistemas Operativos",
+  "short_name": "Evaluación SO",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#3A3A3A",
+  "theme_color": "#3A3A3A",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/2721/2721297.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
